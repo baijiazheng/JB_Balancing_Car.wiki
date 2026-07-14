@@ -1,7 +1,6 @@
-## Goal
-### This project is designed to build a robotics platform instead of only a balancing car.
----
-## Long-term Target
+# Goal
+This project is designed to build a robotics platform instead of only a balancing car.
+# Long-term Target
 
 Balance
 
