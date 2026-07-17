@@ -2,8 +2,8 @@
 
 ## 📖 Introduction
 
-- [[🏠 Home]]
-- [[📚 Project Overview]]
+- [[🏡 Home]]
+- [[📖 Project Overview]]
 
 ---
 
