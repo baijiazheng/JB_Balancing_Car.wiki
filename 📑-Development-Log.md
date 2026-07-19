@@ -20,9 +20,9 @@ Today's Mission
 
 - [x] 电源检查
 
-- [ ] PID调试
+- [x] PID调试
 
-- [ ] Commit
+- [x] Commit
 
 - [x] 更新Development Log
 
