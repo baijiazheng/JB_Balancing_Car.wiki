@@ -34,6 +34,8 @@ Stretch Goal（挑战目标）
 Boss Goal（终极目标）
 
 🏆 小车连续站立10秒
+
+_"The car stood up for the first time. It was unstable and oscillating, but the control loop was alive. From today, the project enters the optimization stage rather than the debugging stage."_
 ---
 DATE: 2026-07-21 | STATUS: RUNNING
 
