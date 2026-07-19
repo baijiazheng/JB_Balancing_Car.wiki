@@ -34,3 +34,29 @@ Stretch Goal（挑战目标）
 Boss Goal（终极目标）
 
 🏆 小车连续站立10秒
+---
+DATE: 2026-07-21 | STATUS: RUNNING
+
+Sprint: V1.0 First Self Balancing
+
+Today's Mission
+
+- [ ] 检查 IMU 静态噪声（记录 Pitch 波动）
+
+- [ ] 调整 Target_Angle（0° ~ ±2°）
+
+- [ ] 测试不同 Motor_MAX_PWM
+
+- [ ] 接入速度环（Encoder）
+
+- [ ] Git Commit
+
+- [ ] 更新 Development Log
+
+Stretch Goal（挑战目标）
+
+⭐ 连续站立 30 秒
+
+Boss Goal（终极目标）
+
+🏆 V1.0 First Self Balancing Release
