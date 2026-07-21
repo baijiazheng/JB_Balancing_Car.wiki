@@ -17,7 +17,6 @@
 ## 💻 Software
 
 - [[⚙ Software Architecture]]
-- [[📚 Learning Notes]]
 
 ---
 
