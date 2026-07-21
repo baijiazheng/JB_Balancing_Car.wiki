@@ -66,3 +66,15 @@ Solution
 - 把保险丝直接拨走，把两个焊盘短接，完美驱动双轮
 
 ---
+Problem
+
+High-frequency oscillation occurred when the motor rapidly switched direction.
+
+Cause
+
+The sudden direction reversal generated mechanical vibration,
+which propagated through the chassis and interfered with the IMU measurements.
+
+Solution
+
+Implement a PWM Slew Rate Limiter to smooth the motor output.
