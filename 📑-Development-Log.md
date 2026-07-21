@@ -37,23 +37,25 @@ Boss Goal（终极目标）
 
 _"The car stood up for the first time. It was unstable and oscillating, but the control loop was alive. From today, the project enters the optimization stage rather than the debugging stage."_
 ---
-DATE: 2026-07-21 | STATUS: RUNNING
+# DATE: 2026-07-21 | STATUS: RUNNING
 
-Sprint: V1.0 First Self Balancing
+Sprint: V1.0 First Self Balancing & Motion Smoothing
 
 Today's Mission
 
-- [ ] 检查 IMU 静态噪声（记录 Pitch 波动）
+- [x] 检查 IMU 静态噪声（记录 Pitch 波动）
+
+- [x] implement the PWM Slew Rate Limiter.
 
 - [ ] 调整 Target_Angle（0° ~ ±2°）
 
-- [ ] 测试不同 Motor_MAX_PWM
+- [ ] 测试不同 Motor_MAX_PWM & PWM_Dead-zone
 
 - [ ] 接入速度环（Encoder）
 
-- [ ] Git Commit
+- [x] Git Commit
 
-- [ ] 更新 Development Log
+- [x] 更新 Development Log
 
 Stretch Goal（挑战目标）
 
@@ -62,3 +64,7 @@ Stretch Goal（挑战目标）
 Boss Goal（终极目标）
 
 🏆 V1.0 First Self Balancing Release
+
+_"因为控制器命令电机在极短时间内完成正反转切换，执行器产生换向冲击（Direction Reversal Shock），机械振动通过车架传递到 IMU，形成额外的反馈振荡。"_
+
+---
