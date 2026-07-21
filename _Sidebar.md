@@ -31,6 +31,5 @@
 
 ## 📦 Engineering
 
-- [[📐 Design Decisions]]
 - [[📈 Version History]]
 
