@@ -77,4 +77,9 @@ which propagated through the chassis and interfered with the IMU measurements.
 
 Solution
 
-Implement a PWM Slew Rate Limiter to smooth the motor output.
+- Implement a PWM Slew Rate Limiter to smooth the motor output.
+- Maintain strong recovery capability for large disturbances while reducing vibration around the balance point.
+
+---
+Problem
+
