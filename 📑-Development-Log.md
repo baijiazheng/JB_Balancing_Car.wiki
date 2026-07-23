@@ -75,18 +75,18 @@ Sprint: V1.1 Velocity Control Introduction
 
 Today's Mission
 
-- [ ] Encoder velocity verification
+- [x] Encoder velocity verification
 
 Confirm left/right speed reading
 Record unit (pulse/s or rpm)
 
-- [ ] Understand cascade control architecture
+- [x] Understand cascade control architecture
 
 Angle PD = inner loop
 
 Speed PI = outer loop
 
-- [ ] Implement Speed Feedback Prototype
+- [x] Implement Speed Feedback Prototype
 
 ---
 
