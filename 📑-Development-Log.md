@@ -47,9 +47,9 @@ Today's Mission
 
 - [x] implement the PWM Slew Rate Limiter.
 
-- [ ] 调整 Target_Angle（0° ~ ±2°）
+- [x] 调整 Target_Angle（0° ~ ±2°）
 
-- [ ] 测试不同 Motor_MAX_PWM & PWM_Dead-zone
+- [x] 测试不同 Motor_MAX_PWM & PWM_Dead-zone
 
 - [ ] 接入速度环（Encoder）
 
@@ -68,3 +68,25 @@ Boss Goal（终极目标）
 _"因为控制器命令电机在极短时间内完成正反转切换，执行器产生换向冲击（Direction Reversal Shock），机械振动通过车架传递到 IMU，形成额外的反馈振荡。"_
 
 ---
+
+# DATE: 2026-07-23 | STATUS: RUNNING
+
+Sprint: V1.1 Velocity Control Introduction
+
+Today's Mission
+
+- [ ] Encoder velocity verification
+
+Confirm left/right speed reading
+Record unit (pulse/s or rpm)
+
+- [ ] Understand cascade control architecture
+
+Angle PD = inner loop
+
+Speed PI = outer loop
+
+- [ ] Implement Speed Feedback Prototype
+
+---
+
