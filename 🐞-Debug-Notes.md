@@ -81,5 +81,20 @@ Solution
 - Maintain strong recovery capability for large disturbances while reducing vibration around the balance point.
 
 ---
-Problem
 
+# Encoder Test Log
+
+Date:
+2026-07-24
+
+Problem:
+Encoder lost pulses under USB power only.
+
+Cause:
+Insufficient power condition / unstable signal.
+
+Solution:
+Use complete battery power system.
+
+Status:
+Resolved.
