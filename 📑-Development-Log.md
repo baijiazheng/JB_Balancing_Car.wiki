@@ -99,3 +99,13 @@ Today's Mission
 - [x] System Mode
 
 - [x] Resolved the Encoder electronic problem
+
+---
+
+# DATE：2026-07-24 | STATUS: RUNNING
+
+JB_Balancing_Car V1.1 — Speed Loop Day01
+
+Today's Mission
+
+- [x] resolve the Encoder problem.
