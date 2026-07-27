@@ -98,3 +98,9 @@ Use complete battery power system.
 
 Status:
 Resolved.
+
+---
+
+Encoder feedback corruption under motor PWM
+
+[[text](url)](https://github.com/baijiazheng/JB_Balancing_Car/blob/main/doc/debugging/Encoder_Debug-notes.md)
