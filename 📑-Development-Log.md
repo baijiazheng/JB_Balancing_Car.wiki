@@ -109,3 +109,16 @@ JB_Balancing_Car V1.1 — Speed Loop Day01
 Today's Mission
 
 - [x] resolve the Encoder problem.
+
+---
+# DATE：2026-07-28 | STATUS: RUNNING
+
+JB_Balancing_Car V1.1 — Speed Loop Day05
+
+Today's Mission
+
+- [x] resolve the Encoder’s other problem.
+
+- [x] implement the PD velocity loop.
+
+- [x] tune the KP
